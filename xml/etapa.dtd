@@ -1,0 +1,73 @@
+<!ELEMENT etapa (nombre, numero, longitud, fecha, tiempoGanador, velocidadMediaGanador, desnivel, 
+origen, destino, tipo, referencias, fotografias, videos, podcasts, salida, meta, hitos, pAnonimos, podioEtapa, podioClasificacion, podioEquipos)>
+
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT numero (#PCDATA)>
+
+<!ELEMENT longitud (#PCDATA)>
+<!ATTLIST longitud unidades CDATA #REQUIRED>
+
+<!ELEMENT fecha (#PCDATA)>
+<!ELEMENT tiempoGanador (#PCDATA)>
+
+<!ELEMENT velocidadMediaGanador (#PCDATA)>
+<!ATTLIST velocidadMediaGanador unidades CDATA #REQUIRED>
+
+<!ELEMENT desnivel (#PCDATA)>
+<!ATTLIST desnivel unidades CDATA #REQUIRED>
+
+<!ELEMENT origen (#PCDATA)>
+<!ELEMENT destino (#PCDATA)>
+<!ELEMENT tipo (#PCDATA)>
+
+<!ELEMENT referencias (referencia, referencia, referencia, referencia*)> 
+<!ELEMENT referencia (#PCDATA)>
+
+<!ELEMENT fotografias (fotografia, (fotografia, (fotografia, (fotografia, fotografia?)?)?)?)>
+<!ELEMENT fotografia (#PCDATA)>
+
+<!ELEMENT videos (video, video?, video?)>
+<!ELEMENT video (#PCDATA)>
+
+
+<!ELEMENT podcasts (podcast, podcast?, podcast?)>
+<!ELEMENT podcast (#PCDATA)>
+
+
+<!ELEMENT salida (coordenadas)>
+<!ELEMENT meta (coordenadas)>
+
+<!ELEMENT coordenadas (longitudGeo, latitudGeo, altitudGeo)>
+
+<!ELEMENT longitudGeo (#PCDATA)>
+<!ATTLIST longitudGeo unidades CDATA #REQUIRED>
+
+<!ELEMENT latitudGeo (#PCDATA)>
+<!ATTLIST latitudGeo unidades CDATA #REQUIRED>
+
+<!ELEMENT altitudGeo (#PCDATA)>
+<!ATTLIST altitudGeo unidades CDATA #REQUIRED>
+
+<!ELEMENT hitos (hito+)>
+<!ELEMENT hito (nombreHito, tipoHito, coordenadas, distanciaSalida)>
+<!ELEMENT nombreHito (#PCDATA)>
+<!ELEMENT tipoHito (#PCDATA)>
+<!ELEMENT distanciaSalida (#PCDATA)>
+<!ATTLIST distanciaSalida unidades CDATA #REQUIRED>
+
+<!ELEMENT pAnonimos (puntoAnonimo*)>
+<!ELEMENT puntoAnonimo (nombrePunto?, coordenadas, distanciaSalida)>
+<!ELEMENT nombrePunto (#PCDATA)>
+
+<!ELEMENT podioEtapa (ciclista, ciclista, ciclista)>
+<!ELEMENT podioClasificacion (ciclista, ciclista, ciclista)>
+<!ELEMENT ciclista (posicion, ciclistaNombre, equipo, tiempoTotal, diferenciaTiempo)>
+<!ELEMENT posicion (#PCDATA)>
+<!ELEMENT ciclistaNombre (#PCDATA)>
+<!ELEMENT equipo (#PCDATA)>
+<!ELEMENT tiempoTotal (#PCDATA)>
+<!ELEMENT diferenciaTiempo (#PCDATA)>
+
+<!ELEMENT podioEquipos (equipoClasificado, equipoClasificado, equipoClasificado)>
+<!ELEMENT equipoClasificado (posicion, equipoNombre, tiempoTotal, diferenciaTiempo)>
+<!ELEMENT equipoNombre (#PCDATA)>

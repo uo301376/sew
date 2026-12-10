@@ -1,0 +1,84 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026: Etapa</title>
+
+    <meta name="author" content="Pablo Suarez Alcantara" />
+    <meta name="description" content="Documento etapa.html del proyecto LaVuelta2026" />
+    
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+
+    <!--import(externa) leaflet(mapas)-->                                                              
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+    <link rel="icon" href="multimedia/favicon.ico" />
+
+    <!--import(externa) JQUERY-->
+    <script src="https://code.jquery.com/jquery-3.8.0.min.js" integrity="sha256-Qsm+tn0R947bY3ltDZv7B00PwaILR61y/Lf7Dz3Gpv4=" crossorigin="anonymous"></script>
+
+    <!--import(externa) LEAFLET (mapas)-->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+    <script src="js/etapa.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html" title="Página de inicio de LaVuelta2026">LaVuelta2026</a></h1>
+        
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+
+        <nav>
+            <a href="index.html" title="Página de inicio de LaVuelta2026">Inicio</a>
+            <a href="ciclista.html" title="Información del ciclista">Ciclista</a>
+            <a href="equipo.html" title="Información del equipo del ciclista">Equipo</a>
+            <a href="etapa.html" title="Información de la etapa" aria-current="page">Etapa</a>
+            <a href="meteorologia.html" title="Información meteorológica de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de La Vuelta 2026">Clasificaciones</a>
+            <a href="juegos.html" title="Juego de preguntas sobre la etapa">Juegos</a>
+            <a href="ayuda.html" title="Ayuda sobre el uso del proyecto">Ayuda</a>
+        </nav>
+    </header>
+
+    <!--Herramientas-->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Zona de administración de LaVuelta2026"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
+    </div>
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html" title="Página de inicio de LaVuelta2026">Inicio</a> &gt;&gt;</li>
+            <li>Etapa</li>
+        </ol>
+    </nav>
+
+    <main>
+
+        <h2>Etapa</h2>
+        
+        <label for="archivoXML">Selecciona el archivo xml de la etapa</label>
+        <input type="file" id="archivoXML" accept=".xml" />
+        
+    </main>
+    
+    <footer>
+        <p>Pablo Suárez Alcántara</p>
+        <address>
+            <a href="mailto:UO301376@uniovi.es" title="Enviar un correo electrónico">UO301376@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

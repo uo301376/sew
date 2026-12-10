@@ -1,0 +1,262 @@
+/* ***************************************/
+/*           LaVuelta2026                */
+/*          Estilos layout               */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Pablo Suárez Alcántara */
+/*  Correo electrónico (uniovi): uo301376@uniovi.es */
+/*  Grupo de laboratorio: 11             */
+/* ***************************************/
+
+/* Especificidad: 002 */
+section:has(picture) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Especificidad: 003 */
+section:has(picture) > h3 {
+    flex-basis: 100%;
+}
+
+/* Especificidad: 003 */
+section:has(picture) > picture {
+    order: 1;
+}
+
+/* Especificidad: 003 */
+section:has(picture) > ul {
+    order: 2;
+    list-style-type: none;
+}
+
+/* Especificidad: 002 */
+section:has(video) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    row-gap: 1em; 
+}
+
+/* Especificidad: 003 */
+section:has(article + article) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+    row-gap: 1em;
+    column-gap: 1em;
+}
+
+/* Especificidad: 004 */
+section:has(article + article) > h3 {
+    grid-column-start: 1;
+    grid-column-end: -1;
+}
+
+
+/* Especificidad: 001 */
+body {
+    min-height: 100vh;
+    display: grid;
+    grid-template-areas:
+        "cabecera"
+        "herramientas"
+        "migas"
+        "contenido"
+        "pie";
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto 1fr auto;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+}
+
+/* Especificidad: 002 */
+body > header {
+    grid-row-start: cabecera;
+    grid-row-end: cabecera;
+    grid-column-start: cabecera;
+    grid-column-end: cabecera;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 1em;
+    padding-right: 1em;
+}
+
+/* Especificidad: 004 */
+body > div:has(search) + nav{ 
+    grid-row-start: migas;
+    grid-row-end: migas;
+    grid-column-start: migas;
+    grid-column-end: migas;
+    padding-left: 1em;
+    padding-right: 1em;
+}
+
+/* Especificidad: 002 */
+div:has(search) {
+    grid-row-start: herramientas;
+    grid-row-end: herramientas;
+    grid-column-start: herramientas;
+    grid-column-end: herramientas;
+    justify-self: end;
+    display: flex;
+    align-items: center;
+    column-gap: 1em;
+    margin-top: 0.5em;
+    margin-right: 1em;
+    margin-bottom: 0.5em;
+}
+
+/* Especificidad: 001 */
+search {
+    padding-top: 0.25em;
+    padding-right: 0.5em;
+    padding-bottom: 0.25em;
+    padding-left: 0.5em;
+    border-width: 0.1em;
+    border-style: solid;
+}
+
+/* Especificidad: 002 */
+body > main {
+    grid-row-start: contenido;
+    grid-row-end: contenido;
+    grid-column-start: contenido;
+    grid-column-end: contenido;
+    padding-left: 1em;
+    padding-right: 1em;
+}
+
+/* Especificidad: 002 */
+body > footer {
+    grid-row-start: pie;
+    grid-row-end: pie;
+    grid-column-start: pie;
+    grid-column-end: pie;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Especificidad: 002 */
+header > nav {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 1em;
+}
+
+/* Especificidad: 002 */
+footer > p {
+    margin-top: 0.5em;
+    margin-bottom: 0.25em;
+}   
+
+/* Especificidad: 002 */
+header > button {
+    display: none;
+}
+
+/* Especificidad: 002 */
+main img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Especificidad: 002 */
+main > div {
+    height: 25em;
+    max-width: 40em;
+    margin-bottom: 1em;
+}
+
+/* Tablets */
+@media (max-width: 1024px) {
+
+    /* Especificidad: 003 */
+    section:has(article + article) {
+        grid-template-columns: repeat(2, 1fr); /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
+    }
+
+    /* Especificidad: 002 */
+    header > nav {
+        align-self: stretch;
+        display: none; /*ADVERTENCIA: redefinición de la propiedad con valor original flex */
+    }
+
+    /* Especificidad: 003 */
+    header > nav > a {
+        flex-grow: 1;
+        text-align: center;
+    }
+
+    /* Especificidad: 004 */
+    body > div:has(search) + nav {
+        display: none;
+    }
+
+    /* Especificidad: 011 */
+    nav.abierto {
+        display: flex;
+        flex-direction: column;
+        row-gap: 0.5em;
+    }
+    
+    /* Especificidad: 002 */
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        margin-bottom: 0.5em;
+    }
+
+    /* Especificidad: 002, 002 */
+    body > header, div:has(search) {
+        flex-direction: column;
+    }
+    
+}
+
+/* Movil */
+@media (max-width: 768px) {
+
+    /* Especificidad: 003 */
+    section:has(article + article) {
+        grid-template-columns: 1fr; /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(2, 1fr) */
+    }
+
+
+    /* Especificidad: 003 */
+    section:has(video) > video {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Especificidad: 003 */
+    section:has(video) > audio {
+        max-width: 100%;
+    }
+
+    /* Especificidad: 002 */
+    form > fieldset {
+        min-width: 0;
+    }
+
+    /* Especificidad: 001 */
+    textarea {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+
+    /* Especificidad: 002 */
+    main > div {
+        max-width: none; /*ADVERTENCIA: redefinición de la propiedad con valor original 40em */
+        height: 20em; /*ADVERTENCIA: redefinición de la propiedad con valor original 25em */
+    }
+}
+

@@ -1,0 +1,217 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026: Juegos</title>
+
+    <meta name="author" content="Pablo Suarez Alcantara" />
+    <meta name="description" content="Documento juegos.html del proyecto LaVuelta2026" />
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+
+    <link rel="icon" href="multimedia/favicon.ico" />
+
+    <script src="js/formulario.js" defer></script>
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html" title="Página de inicio de LaVuelta2026">LaVuelta2026</a></h1>
+
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+
+        <nav>
+            <a href="index.html" title="Página de inicio de LaVuelta2026">Inicio</a>
+            <a href="ciclista.html" title="Información del ciclista">Ciclista</a>
+            <a href="equipo.html" title="Información del equipo del ciclista">Equipo</a>
+            <a href="etapa.html" title="Información de la etapa">Etapa</a>
+            <a href="meteorologia.html" title="Información meteorológica de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de La Vuelta 2026">Clasificaciones</a>
+            <a href="juegos.html" title="Juego de preguntas sobre la etapa" aria-current="page">Juegos</a>
+            <a href="ayuda.html" title="Ayuda sobre el uso del proyecto">Ayuda</a>
+        </nav>
+    </header>
+
+    <!--Herramientas-->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Zona de administración de LaVuelta2026"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
+    </div>
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html" title="Página de inicio de LaVuelta2026">Inicio</a> &gt;&gt;</li>
+            <li>Juegos</li>
+        </ol>
+    </nav>
+
+    <main>
+    
+        <h2>Juegos</h2>
+
+        <h3>¿Conoces la etapa?</h3>
+        <p>Pon a prueba lo que sabes sobre la etapa 6 de La Vuelta 2026. El juego consta de 10 preguntas sobre la información de la etapa.</p>
+
+        <form>
+            <fieldset>
+                <legend>Etapa 6: Alcossebre - Castelló</legend>
+                <p>
+                    <label for="numeroEtapa">¿Qué número tiene la etapa?</label>
+                    <input type="number" id="numeroEtapa" name="numeroEtapa" min="1" max="21" />
+                </p>
+
+                <p>
+                    <label for="fechaEtapa">¿En qué fecha se disputa la etapa?</label>
+                    <input type="date" id="fechaEtapa" name="fechaEtapa" min="2026-08-22" max="2026-09-13" />
+                </p>
+
+                <p>
+                    <label for="salidaEtapa">¿Dónde sale la etapa?</label>
+                    <select id="salidaEtapa" name="salidaEtapa" required>
+                        <option value="">Seleccione una opción</option>
+                        <option>Mónaco</option>
+                        <option>Gruissan</option>
+                        <option>Andorra la Vella</option>
+                        <option>Falset</option>
+                        <option>Alcossebre</option>
+                        <option>Vall d'Alba</option>
+                        <option>Puçol</option>
+                        <option>Villajoyosa</option>
+                        <option>Alcaraz</option>
+                        <option>Cartagena</option>
+                        <option>Vera</option>
+                        <option>Almuñécar</option>
+                        <option>Jaén</option>
+                        <option>Palma del Río</option>
+                        <option>Cortegana</option>
+                        <option>Dos Hermanas</option>
+                        <option>El Puerto de Santa María</option>
+                        <option>Vélez-Málaga</option>
+                        <option>La Calahorra</option>
+                        <option>Granada</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="llegadaEtapa">¿Dónde llega la etapa?</label>
+                    <select id="llegadaEtapa" name="llegadaEtapa" required>
+                        <option value="">Seleccione una opción</option>
+                        <option>Mónaco</option>
+                        <option>Manosque</option>
+                        <option>Font-Romeu</option>
+                        <option>Andorra la Vella</option>
+                        <option>Roquetes</option>
+                        <option>Castelló</option>
+                        <option>Aramón Valdelinares</option>
+                        <option>Xeraco</option>
+                        <option>Alto de Aitana</option>
+                        <option>Elche de la Sierra</option>
+                        <option>Lorca</option>
+                        <option>Calar Alto</option>
+                        <option>Loja</option>
+                        <option>Sierra de la Pandera</option>
+                        <option>Córdoba</option>
+                        <option>Palos de la Frontera</option>
+                        <option>Sevilla</option>
+                        <option>Jerez de la Frontera</option>
+                        <option>Peñas Blancas</option>
+                        <option>Collado del Alguacil</option>
+                        <option>Granada</option>
+                    </select>
+                </p>
+
+                <p>
+                    ¿De qué tipo es la etapa?
+                    <input type="radio" id="tipoLlana" name="tipoEtapa" value="llana"/>
+                    <label for="tipoLlana">Llana</label>
+                    <input type="radio" id="tipoMediaMontana" name="tipoEtapa" value="media-montana"/>
+                    <label for="tipoMediaMontana">Media montaña</label>
+                    <input type="radio" id="tipoMontana" name="tipoEtapa" value="montana"/>
+                    <label for="tipoMontana">Montaña</label>
+                    <input type="radio" id="tipoCRI" name="tipoEtapa" value="cri"/>
+                    <label for="tipoCRI">Contrarreloj individual</label>
+                    <input type="radio" id="tipoCRE" name="tipoEtapa" value="cre"/>
+                    <label for="tipoCRE">Contrarreloj por equipos</label>
+                </p>
+
+                <p>
+                    ¿Qué hitos tiene la etapa?
+                    <input type="checkbox" id="hitoPuerto" name="hitos" value="puerto" />
+                    <label for="hitoPuerto">Puerto de montaña</label>
+                    <input type="checkbox" id="hitoEspecial" name="hitos" value="especial" />
+                    <label for="hitoEspecial">Puerto categoría especial</label>
+                    <input type="checkbox" id="hitoSprintIntermedio" name="hitos" value="sprint-intermedio"/>
+                    <label for="hitoSprintIntermedio">Sprint intermedio</label>
+                    <input type="checkbox" id="hitoSprintBonificado" name="hitos" value="sprint-bonificado"/>
+                    <label for="hitoSprintBonificado">Sprint bonificado</label>
+                    <input type="checkbox" id="hitoNinguno" name="hitos" value="ninguno"/>
+                    <label for="hitoNinguno">Sin hitos</label>
+                </p>
+
+                <p>
+                    <label for="durezaEtapa">Valora la dureza de la etapa (1 = muy fácil, 10 = muy dura):</label>
+                    1
+                    <input type="range" id="durezaEtapa" name="durezaEtapa" min="1" max="10" step="1" list="marcasDureza" />
+                    10
+                    <datalist id="marcasDureza">
+                        <option value="1"></option>
+                        <option value="2"></option>
+                        <option value="3"></option>
+                        <option value="4"></option>
+                        <option value="5"></option>
+                        <option value="6"></option>
+                        <option value="7"></option>
+                        <option value="8"></option>
+                        <option value="9"></option>
+                        <option value="10"></option>
+                    </datalist>
+                </p>
+
+                <p>
+                    <label for="longitudEtapa">¿Cuántos kilómetros tiene la etapa?</label>
+                    <input type="number" id="longitudEtapa" name="longitudEtapa" min="0" step="0.1" />
+                </p>
+
+                <p>
+                    <label for="desnivelEtapa">¿Cuál es el desnivel acumulado que tiene la etapa?</label>
+                    <input type="number" id="desnivelEtapa" name="desnivelEtapa" min="0" step="1" />
+                </p>
+
+                <p>
+                    <label for="descripcionEtapa">Describe brevemente la etapa:</label>
+                    <textarea id="descripcionEtapa" name="descripcionEtapa" rows="4" cols="50"></textarea>
+                </p>
+
+                <p>
+                    <label for="nombreParticipante">Tu nombre:</label>
+                    <input type="text" id="nombreParticipante" name="nombreParticipante"/>
+                </p>
+
+                <p>
+                    <button type="submit">Enviar respuestas</button>
+                </p>
+            </fieldset>
+        </form>
+
+    </main>
+    
+    <footer>
+        <p>Pablo Suárez Alcántara</p>
+        <address>
+            <a href="mailto:UO301376@uniovi.es" title="Enviar un correo electrónico">UO301376@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

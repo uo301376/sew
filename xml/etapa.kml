@@ -1,0 +1,321 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Planimetría - Alcosebre a Castelló</name>
+    <Style id="salidaMeta">
+      <IconStyle>
+        <color>ff0000ff</color>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="puerto">
+      <IconStyle>
+        <color>ff00ff00</color>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="sprint">
+      <IconStyle>
+        <color>ffff0000</color>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="anonimo">
+      <IconStyle>
+        <color>ff00ffff</color>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Placemark>
+      <name>Recorrido de la etapa</name>
+      <Style>
+        <LineStyle>
+          <color>ff0000ff</color>
+          <width>4</width>
+        </LineStyle>
+      </Style>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>0.246426,40.252016,60
+0.226999,40.297600,148
+0.183836,40.294156,269
+0.134371,40.317261,247
+0.119948,40.308820,180
+0.077424,40.261690,271
+0.037930,40.281926,309
+0.028233,40.319558,819
+0.028605,40.299965,791
+0.046654,40.351820,624
+-0.028688,40.318118,546
+-0.030043,40.277928,769
+-0.032848,40.276025,783
+-0.006429,40.258725,670
+-0.029295,40.170838,278
+0.075328,40.160486,363
+0.151420,40.138920,9
+0.133267,40.097012,6
+0.0642,40.0554,22
+0.049151,40.054725,48
+0.026790,40.075047,418
+0.005552,40.050247,150
+0.065229,40.049790,9
+0.045156,40.075594,329
+0.030838,40.085806,691
+0.022743,40.077001,545
+-0.009628,40.025759,26
+-0.036741,40.014346,26
+-0.025603,39.982018,17
+-0.033473,39.975809,18
+</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Salida: Alcossebre</name>
+      <description>km 0.0 - 60 m</description>
+      <styleUrl>#salidaMeta</styleUrl>
+      <Point>
+        <coordinates>0.246426,40.252016,60</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 1</name>
+      <description>km 5.8 - 148 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>0.226999,40.297600,148</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 2</name>
+      <description>km 11.5 - 269 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>0.183836,40.294156,269</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 3</name>
+      <description>km 19.6 - 247 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>0.134371,40.317261,247</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 4</name>
+      <description>km 22.3 - 180 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>0.119948,40.308820,180</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 5</name>
+      <description>km 28.9 - 271 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>0.077424,40.261690,271</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 6</name>
+      <description>km 30.6 - 309 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>0.037930,40.281926,309</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 7</name>
+      <description>km 44.2 - 819 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>0.028233,40.319558,819</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto de la Serratella</name>
+      <description>km 44.6 - 791 m</description>
+      <styleUrl>#puerto</styleUrl>
+      <Point>
+        <coordinates>0.028605,40.299965,791</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 8</name>
+      <description>km 50.0 - 624 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>0.046654,40.351820,624</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 9</name>
+      <description>km 58.9 - 546 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>-0.028688,40.318118,546</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 10</name>
+      <description>km 65.9 - 769 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>-0.030043,40.277928,769</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Coll de la Bandereta</name>
+      <description>km 66.3 - 783 m</description>
+      <styleUrl>#puerto</styleUrl>
+      <Point>
+        <coordinates>-0.032848,40.276025,783</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 11</name>
+      <description>km 71.1 - 670 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>-0.006429,40.258725,670</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 12</name>
+      <description>km 87.0 - 278 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>-0.029295,40.170838,278</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 13</name>
+      <description>km 97.6 - 363 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>0.075328,40.160486,363</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 14</name>
+      <description>km 107.0 - 9 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>0.151420,40.138920,9</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 15</name>
+      <description>km 112.0 - 6 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>0.133267,40.097012,6</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>SP de Benicassim</name>
+      <description>km 120.1 - 22 m</description>
+      <styleUrl>#sprint</styleUrl>
+      <Point>
+        <coordinates>0.0642,40.0554,22</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 16</name>
+      <description>km 122.0 - 48 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>0.049151,40.054725,48</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Alto del Desierto de las Palmas</name>
+      <description>km 128.5 - 418 m</description>
+      <styleUrl>#puerto</styleUrl>
+      <Point>
+        <coordinates>0.026790,40.075047,418</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 17</name>
+      <description>km 134.0 - 150 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>0.005552,40.050247,150</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 18</name>
+      <description>km 145.0 - 9 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>0.065229,40.049790,9</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 19</name>
+      <description>km 153.0 - 329 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>0.045156,40.075594,329</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Puerto El Bartolo</name>
+      <description>km 156.8 - 691 m</description>
+      <styleUrl>#puerto</styleUrl>
+      <Point>
+        <coordinates>0.030838,40.085806,691</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 20</name>
+      <description>km 159.0 - 545 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>0.022743,40.077001,545</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 21</name>
+      <description>km 169.0 - 26 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>-0.009628,40.025759,26</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 22</name>
+      <description>km 172.0 - 26 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>-0.036741,40.014346,26</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paso intermedio 23</name>
+      <description>km 177.0 - 17 m</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>-0.025603,39.982018,17</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Meta: Castelló</name>
+      <description>km 177.5 - 18 m</description>
+      <styleUrl>#salidaMeta</styleUrl>
+      <Point>
+        <coordinates>-0.033473,39.975809,18</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

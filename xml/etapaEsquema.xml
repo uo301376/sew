@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<etapa xmlns="http://www.uniovi.es"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.uniovi.es etapa.xsd">
+
+    <nombre>Alcosebre a Castelló</nombre>
+    <numero>6</numero>
+    <longitud unidades="km">177.5</longitud>
+    <fecha>2026-08-27</fecha>
+    <tiempoGanador>PT4H12M40S</tiempoGanador>
+    <velocidadMediaGanador unidades="km/h">42.15</velocidadMediaGanador>
+    <desnivel unidades="m">3080</desnivel>
+    <origen>Alcossebre</origen>
+    <destino>Castelló</destino>
+    <tipo>Media Montaña</tipo>
+
+    <referencias>
+        <referencia>https://es.wikipedia.org/wiki/Alcoc%C3%A9ber</referencia>
+        <referencia>https://es.wikipedia.org/wiki/Castell%C3%B3n_de_la_Plana</referencia>
+        <referencia>https://www.comunitatvalenciana.com/es/castello-castellon/castello-de-la-plana</referencia>
+    </referencias>
+
+    <fotografias>
+        <fotografia>multimedia/cabezacarrera.jpg</fotografia>
+        <fotografia>multimedia/curva_peloton.jpg</fotografia>
+        <fotografia>multimedia/peloton.jpg</fotografia>
+        <fotografia>multimedia/meta.jpg</fotografia>
+    </fotografias>
+
+    <videos>
+        <video>multimedia/resumen.mp4</video>
+        <video>multimedia/caida_pogacar.mp4</video>
+    </videos>
+
+    <podcasts>
+        <podcast>multimedia/podcast_etapa6.mp3</podcast>
+    </podcasts>
+
+    <salida>
+        <coordenadas>
+            <longitudGeo unidades="grados">0.246426</longitudGeo>
+            <latitudGeo unidades="grados">40.252016</latitudGeo>
+            <altitudGeo unidades="m">60</altitudGeo>
+        </coordenadas>
+    </salida>
+
+    <meta>
+        <coordenadas>
+            <longitudGeo unidades="grados">-0.033473</longitudGeo>
+            <latitudGeo unidades="grados">39.975809</latitudGeo>
+            <altitudGeo unidades="m">18</altitudGeo>
+        </coordenadas>
+    </meta>
+
+    <hitos>
+        <hito>
+            <nombreHito>Puerto de la Serratella</nombreHito> 
+            <tipoHito>2ª categoría</tipoHito>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.028605</longitudGeo>
+                <latitudGeo unidades="grados">40.299965</latitudGeo>
+                <altitudGeo unidades="m">791</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">44.6</distanciaSalida>
+        </hito>
+        <hito>
+            <nombreHito>Coll de la Bandereta</nombreHito>
+            <tipoHito>3ª categoría</tipoHito>
+            <coordenadas>
+                <longitudGeo unidades="grados">-0.032848</longitudGeo>
+                <latitudGeo unidades="grados">40.276025</latitudGeo>
+                <altitudGeo unidades="m">783</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">66.3</distanciaSalida>
+        </hito>
+        <hito>
+            <nombreHito>SP de Benicassim</nombreHito>
+            <tipoHito>Sprint Intermedio</tipoHito>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.0642</longitudGeo>
+                <latitudGeo unidades="grados">40.0554</latitudGeo>
+                <altitudGeo unidades="m">22</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">120.1</distanciaSalida>
+        </hito>
+        <hito>
+            <nombreHito>Alto del Desierto de las Palmas</nombreHito>
+            <tipoHito>2ª categoría</tipoHito>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.026790</longitudGeo>
+                <latitudGeo unidades="grados">40.075047</latitudGeo>
+                <altitudGeo unidades="m">418</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">128.5</distanciaSalida>
+        </hito>
+        <hito>
+            <nombreHito>Puerto El Bartolo</nombreHito>
+            <tipoHito>1ª categoría</tipoHito>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.030838</longitudGeo>
+                <latitudGeo unidades="grados">40.085806</latitudGeo>
+                <altitudGeo unidades="m">691</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">156.8</distanciaSalida>
+        </hito>
+    </hitos>
+
+    <pAnonimos>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 1</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.226999</longitudGeo>
+                <latitudGeo unidades="grados">40.297600</latitudGeo>
+                <altitudGeo unidades="m">148</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">5.8</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 2</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.183836</longitudGeo>
+                <latitudGeo unidades="grados">40.294156</latitudGeo>
+                <altitudGeo unidades="m">269</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">11.5</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 3</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.134371</longitudGeo>
+                <latitudGeo unidades="grados">40.317261</latitudGeo>
+                <altitudGeo unidades="m">247</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">19.6</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 4</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.119948</longitudGeo>
+                <latitudGeo unidades="grados">40.308820</latitudGeo>
+                <altitudGeo unidades="m">180</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">22.3</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 5</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.077424</longitudGeo> 
+                <latitudGeo unidades="grados">40.261690</latitudGeo>
+                <altitudGeo unidades="m">271</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">28.9</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 6</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.037930</longitudGeo>
+                <latitudGeo unidades="grados">40.281926</latitudGeo>
+                <altitudGeo unidades="m">309</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">30.6</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 7</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.028233</longitudGeo>
+                <latitudGeo unidades="grados">40.319558</latitudGeo>
+                <altitudGeo unidades="m">819</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">44.2</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 8</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.046654</longitudGeo>
+                <latitudGeo unidades="grados">40.351820</latitudGeo>
+                <altitudGeo unidades="m">624</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">50.0</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 9</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">-0.028688</longitudGeo>
+                <latitudGeo unidades="grados">40.318118</latitudGeo>
+                <altitudGeo unidades="m">546</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">58.9</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 10</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">-0.030043</longitudGeo>
+                <latitudGeo unidades="grados">40.277928</latitudGeo>
+                <altitudGeo unidades="m">769</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">65.9</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 11</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">-0.006429</longitudGeo> 
+                <latitudGeo unidades="grados">40.258725</latitudGeo>
+                <altitudGeo unidades="m">670</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">71.1</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 12</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">-0.029295</longitudGeo>
+                <latitudGeo unidades="grados">40.170838</latitudGeo>
+                <altitudGeo unidades="m">278</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">87.0</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 13</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.075328</longitudGeo>
+                <latitudGeo unidades="grados">40.160486</latitudGeo>
+                <altitudGeo unidades="m">363</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">97.6</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 14</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.151420</longitudGeo>
+                <latitudGeo unidades="grados">40.138920</latitudGeo>
+                <altitudGeo unidades="m">9</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">107</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 15</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.133267</longitudGeo>
+                <latitudGeo unidades="grados">40.097012</latitudGeo>
+                <altitudGeo unidades="m">6</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">112</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 16</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.049151</longitudGeo>
+                <latitudGeo unidades="grados">40.054725</latitudGeo>
+                <altitudGeo unidades="m">48</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">122</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 17</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.005552</longitudGeo>
+                <latitudGeo unidades="grados">40.050247</latitudGeo>
+                <altitudGeo unidades="m">150</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">134</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 18</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.065229</longitudGeo>
+                <latitudGeo unidades="grados">40.049790</latitudGeo>
+                <altitudGeo unidades="m">9</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">145</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 19</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.045156</longitudGeo>
+                <latitudGeo unidades="grados">40.075594</latitudGeo>
+                <altitudGeo unidades="m">329</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">153</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 20</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">0.022743</longitudGeo> 
+                <latitudGeo unidades="grados">40.077001</latitudGeo>
+                <altitudGeo unidades="m">545</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">159</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 21</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">-0.009628</longitudGeo>
+                <latitudGeo unidades="grados">40.025759</latitudGeo>
+                <altitudGeo unidades="m">26</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">169</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 22</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">-0.036741</longitudGeo>
+                <latitudGeo unidades="grados">40.014346</latitudGeo>
+                <altitudGeo unidades="m">26</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">172</distanciaSalida>
+        </puntoAnonimo>
+        <puntoAnonimo>
+            <nombrePunto>Paso intermedio 23</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidades="grados">-0.025603</longitudGeo>
+                <latitudGeo unidades="grados">39.982018</latitudGeo>
+                <altitudGeo unidades="m">17</altitudGeo>
+            </coordenadas>
+            <distanciaSalida unidades="km">177</distanciaSalida>
+        </puntoAnonimo>
+    </pAnonimos>
+
+
+    <podioEtapa>
+        <ciclista>
+            <posicion>1</posicion>
+            <ciclistaNombre>Tadej Pogacar</ciclistaNombre>
+            <equipo>UAE Team Emirates XRG</equipo>
+            <tiempoTotal>PT4H12M40S</tiempoTotal>
+            <diferenciaTiempo>PT0S</diferenciaTiempo>
+        </ciclista>
+        <ciclista>
+            <posicion>2</posicion>
+            <ciclistaNombre>Enric Mas</ciclistaNombre>
+            <equipo>Movistar Team</equipo>
+            <tiempoTotal>PT4H12M40S</tiempoTotal>
+            <diferenciaTiempo>PT0S</diferenciaTiempo>
+        </ciclista>
+        <ciclista>
+            <posicion>3</posicion>
+            <ciclistaNombre>Ramses Debruyne</ciclistaNombre>
+            <equipo>Alpecin - Premier Tech</equipo>
+            <tiempoTotal>PT4H13M26S</tiempoTotal>
+            <diferenciaTiempo>PT46S</diferenciaTiempo>
+        </ciclista>
+    </podioEtapa>
+
+
+    <podioClasificacion>
+        <ciclista>
+            <posicion>1</posicion>
+            <ciclistaNombre>Tadej Pogacar</ciclistaNombre>
+            <equipo>UAE Team Emirates XRG</equipo>
+            <tiempoTotal>PT15H38M27S</tiempoTotal>
+            <diferenciaTiempo>PT0S</diferenciaTiempo>
+        </ciclista>
+        <ciclista>
+            <posicion>2</posicion>
+            <ciclistaNombre>Enric Mas</ciclistaNombre>
+            <equipo>Movistar Team</equipo>
+            <tiempoTotal>PT15H42M1S</tiempoTotal>
+            <diferenciaTiempo>PT3M34S</diferenciaTiempo>
+        </ciclista>
+        <ciclista>
+            <posicion>3</posicion>
+            <ciclistaNombre>Primož Roglič</ciclistaNombre>
+            <equipo>Red Bull-Bora-Hansgrohe</equipo>
+            <tiempoTotal>PT15H42M48S</tiempoTotal>
+            <diferenciaTiempo>PT4M21S</diferenciaTiempo>
+        </ciclista>
+    </podioClasificacion>
+
+
+    <podioEquipos>
+        <equipoClasificado>
+            <posicion>1</posicion>
+            <equipoNombre>Decathlon CMA CGM Team</equipoNombre>
+            <tiempoTotal>PT47H20M30S</tiempoTotal>
+            <diferenciaTiempo>PT0S</diferenciaTiempo>
+        </equipoClasificado>
+        <equipoClasificado>
+            <posicion>2</posicion>
+            <equipoNombre>UAE Team Emirates XRG</equipoNombre>
+            <tiempoTotal>PT47H24M52S</tiempoTotal>
+            <diferenciaTiempo>PT4M22S</diferenciaTiempo>
+        </equipoClasificado>
+        <equipoClasificado>
+            <posicion>3</posicion>
+            <equipoNombre>Netcompany Ineos</equipoNombre>
+            <tiempoTotal>PT47H36M31S</tiempoTotal>
+            <diferenciaTiempo>PT16M1S</diferenciaTiempo>
+        </equipoClasificado>
+    </podioEquipos>
+
+
+</etapa>
